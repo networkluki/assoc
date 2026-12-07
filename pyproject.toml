@@ -8,6 +8,7 @@ description = "A Linux clone of the Windows 'assoc' command (extension -> MIME t
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
+authors = [{ name = "networkluki", email = "dev.networkluki@gmail.com" }]
 keywords = ["assoc", "mime", "file-association", "xdg", "freedesktop", "windows"]
 classifiers = [
     "Environment :: Console",
